@@ -1,11 +1,11 @@
-// Edit this list to add or update products.
-// Photo files should be uploaded into the "images" folder.
-// Example image path: "images/steel-plate.jpg"
+// Edit this list to add or update products. Keep photos inside the images folder.
 const PRODUCTS = [
+  {name:"Steel Dinner Set",category:"Steel Bartan",description:"51-piece stainless steel dinner set.",price:"₹3,200",image:"images/steel-dinner-set.jpg"},
+  {name:"Pressure Cooker",category:"Aluminium & Cookware",description:"PNB Euro Triply stainless steel pressure cooker, 3 L.",price:"₹3,000",image:"images/pressure-cooker.jpg"},
+  {name:"Steel Plate",category:"Steel Bartan",description:"Stainless steel plate.",price:"₹345 per KG",image:""},
+  {name:"Copper Jug with Lid",category:"Copper & Brass",description:"Copper water jug with fitted lid and handle.",price:"₹1,800",image:"images/copper-jug.jpg"},
+  {name:"Brass Lota",category:"Copper & Brass",description:"Traditional brass lota.",price:"₹250 per PC",image:""},
+  {name:"Aluminium Kadai",category:"Aluminium & Cookware",description:"Aluminium kadai with two side handles.",price:"₹400 per KG",image:"images/aluminium-kadai.jpg"},
   {name:"Steel Bartan Collection",category:"Steel Bartan",description:"Daily-use steel utensils and kitchen essentials.",price:"Price on request",image:""},
-  {name:"Steel Dinner Set",category:"Steel Bartan",description:"Dinner set for home and gifting.",price:"Price on request",image:""},
-  {name:"Kadai & Cookware",category:"Aluminium & Cookware",description:"Cookware for everyday kitchen use.",price:"Price on request",image:""},
-  {name:"Pressure Cooker",category:"Aluminium & Cookware",description:"Kitchen cooking essential.",price:"Price on request",image:""},
-  {name:"Copper & Brass Items",category:"Copper & Brass",description:"Tamba and peetal items for home and gifting.",price:"Price on request",image:""},
   {name:"Wedding & Puja Collection",category:"Wedding & Puja Items",description:"Utensils and items for special occasions and puja.",price:"Price on request",image:""}
 ];
