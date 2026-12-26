@@ -1,2 +1,13 @@
-// Add products here with their names, categories, descriptions, prices, and image paths.
-const PRODUCTS = [];
+// Add product images and prices when they are provided.
+const PRODUCTS = [
+  "ALUMINIUM UTENSILS",
+  "FIBRE DINNER SET",
+  "STEEL DINNER SET",
+  "STEEL UTENSILS",
+  "PRESSURE COOKER",
+  "PITAL UTENSILS",
+  "TAMBA UTENSIL",
+  "PUJA ITEMS",
+  "STEEL SPOON CUTLERY",
+  "PITAL DINNER SET"
+];
